@@ -5,7 +5,7 @@ resource "google_project_service" "service-api" {
 
   timeouts {
     create = "30m"
-    update = "40m"
+    update = "50m"
   }
 
   # State of the api
